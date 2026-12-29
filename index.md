@@ -35,20 +35,23 @@ versão, o app não faz aquilo.
 |---|---|---|
 | **Nome e e-mail da sua conta Google** | Identificar você, formar a família e permitir que cada pessoa entre nela | A partir da versão com envio das notificações |
 | **Notificações dos apps que você ligou** (todos os campos da notificação: app, hora, título, texto etc.) | Registrar os gastos que os bancos avisam | A partir da versão com envio das notificações |
+| **Apps que você liga ou desliga** na tela "Apps lidos" (nome do pacote, nome de exibição, perfil e se está ligado) | Saber de quais apps vêm as notificações e, na próxima versão, relacionar cada app à conta bancária certa ([detalhes](#apps-ligados)) | A partir da versão com envio das notificações |
 | **Código de aviso do celular** (push token) | Enviar avisos ao seu celular | A partir da versão com avisos no celular |
 | **Texto de formulário e de conversa, voz e imagens** que você enviar | Registrar gastos sem depender da notificação | A partir da versão com formulário, conversa, voz e imagens |
 
 Além disso, o servidor guarda dados técnicos mínimos do celular para que ele possa enviar com segurança: modelo, versão
 do app e uma chave do aparelho (no servidor fica apenas uma impressão dessa chave, nunca a chave em si).
 
-### Só os apps que você liga
+### Só os apps que você liga {#apps-ligados}
 
 O app **só lê as notificações dos apps que você ligar** na tela "Apps lidos". Todos os apps começam desligados. Para
 cada app que já mostrou uma notificação, o app anota apenas a identidade dele (nome do pacote, perfil e nome), sem
 nenhum conteúdo, para poder listá-lo no próprio celular. Quando você **liga ou desliga** um app, o app envia ao
 servidor o nome do pacote, o nome de exibição, o perfil e se está ligado ou desligado, para que a próxima versão
-consiga relacionar cada app à conta bancária certa. Apps em que você nunca mexe não são enviados. O app não pede permissão
-para ver todos os aplicativos instalados.
+consiga relacionar cada app à conta bancária certa. Essa é uma informação sobre os apps instalados no seu celular
+(quais apps de banco e de carteira você usa) e fica guardada no servidor enquanto a conta existir, como os demais
+dados. Apps em que você nunca mexe não são enviados. O app não pede permissão para ver todos os aplicativos
+instalados.
 
 ### Áudio e imagens
 
